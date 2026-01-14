@@ -1,7 +1,7 @@
 # TODO: Build shell-operator
 FROM ghcr.io/flant/shell-operator:v1.6.2 AS shell-operator-base
 
-FROM node:24-slim AS builder
+FROM node:25-slim AS builder
 
 # Build arguments for OCI labels
 ARG VERSION
@@ -27,7 +27,7 @@ RUN curl -sfL "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-${AWS_CLI_VE
 
 RUN npm install -g aws-cdk
 
-FROM node:24-slim
+FROM node:25-slim
 
 # Build arguments for OCI labels (redeclared for final stage)
 ARG VERSION
