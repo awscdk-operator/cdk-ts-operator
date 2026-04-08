@@ -1,5 +1,5 @@
 # TODO: Build shell-operator
-FROM ghcr.io/flant/shell-operator:v1.6.2 AS shell-operator-base
+FROM ghcr.io/flant/shell-operator:v1.14.3 AS shell-operator-base
 
 FROM node:24-slim AS builder
 
